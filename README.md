@@ -7,8 +7,8 @@ This app allows you to take and organize your bookmarks and implements a search 
 - Python 3.11
 - Fast API: Modern Python web framework for building APIs
 - uvicorn: ASGI server that runs the FastAPI application
-- Pydantic: Data valaidation and request/response modeling
-- Docker: Containerization for consistent enviroments
+- Pydantic: Data validation and request/response modeling
+- Docker: Containerization for consistent environments
 - SQLite: Lightweight database for data persistence
 - SQLAlchemy: ORM for database management
 
